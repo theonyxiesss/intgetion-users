@@ -63,3 +63,5 @@ Needs the platform's `public.users` table, the helper `public.enable_rls_deny_al
 - `./server` — `createApp()` HTTP handler
 
 Depends on `@intgetion/kit` (v0.2.0) and `@intgetion/billing/engine` (v0.2.0, chains and SIWE) by git tag. The account page UI stays in the platform.
+
+`./db` — table definitions (Drizzle) for read-only use by other modules.

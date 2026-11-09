@@ -1,13 +1,14 @@
 {
   "name": "@intgetion/users",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Account service for INTGETION JOB LIST: shared profile and account wallet.",
   "license": "UNLICENSED",
   "type": "module",
   "exports": {
     ".": "./src/modules/users/service/index.ts",
     "./ports": "./src/ports.ts",
-    "./server": "./src/server/app.ts"
+    "./server": "./src/server/app.ts",
+    "./db": "./src/db/owned.ts"
   },
   "scripts": {
     "dev": "tsx watch src/server/main.ts",
