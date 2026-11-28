@@ -1,6 +1,6 @@
 {
   "name": "@intgetion/users",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Account service for INTGETION JOB LIST: shared profile and account wallet.",
   "license": "UNLICENSED",
   "type": "module",
@@ -18,8 +18,8 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@intgetion/billing": "github:theonyxiesss/intgetion-billing#v0.2.0",
-    "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.2.0",
+    "@intgetion/billing": "github:theonyxiesss/intgetion-billing#v0.2.1",
+    "@intgetion/kit": "github:theonyxiesss/intgetion-kit#v0.4.0",
     "drizzle-orm": "^0.45.3",
     "pino": "10.4.0",
     "postgres": "^3.4.9",
